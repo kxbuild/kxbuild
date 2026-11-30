@@ -35,14 +35,6 @@ Existing .xcodeproj / .xcworkspace / Package.swift build as they are, with xcode
 | 🤖 **Script and CI friendly** | `--json` prints one JSON event per line, and exit codes follow the usual 0 / non-zero rule |
 | ✍️ **Any editor** | Use it from a terminal, a CI pipeline, or whichever editor you like. Nothing to configure in the project |
 
-## 🖥️ Supported Platforms
-
-| OS | Version | Build | Sign | Install on iPhone |
-|:---:|:---:|:---:|:---:|:---:|
-| <img src="images/windows.svg" width="18" /> **Windows** | Windows 10 / 11 (WSL recommended) | ✅ | ✅ | ✅ |
-| <img src="https://cdn.simpleicons.org/linux/000000" width="18" /> **Linux** | Major distros / WSL | ✅ | ✅ | ✅ |
-| <img src="https://cdn.simpleicons.org/apple/000000" width="18" /> **macOS** | macOS | ✅ | ✅ | ✅ |
-
 ## 🧱 Supported Project Types
 
 Each guide shows how to prepare and build that kind of project with the `kxbuild` command line.
@@ -343,6 +335,7 @@ These sample apps build and run on iPhone with kxbuild from Windows, Linux or ma
 | [Flutter Gallery](https://github.com/kxbuild/flutter-gallery) | Material and Cupertino widgets plus four complete sample apps |
 | [React Native Gallery](https://github.com/kxbuild/react-native-gallery) | 16 demos of React Native's built-in components and APIs |
 | [Expo Gallery](https://github.com/kxbuild/expo-gallery) | 22 Expo SDK modules: camera, sensors, location, SQLite and more |
+| [Kotlin Multiplatform Gallery](https://github.com/kxbuild/kotlin-multiplatform-gallery) | 21 Compose Multiplatform demos: Material 3, lists, animation, Canvas, UIKit and MapKit interop, Ktor |
 | [Godot Gallery](https://github.com/kxbuild/godot-gallery) | 10 Godot 4 demos exported to iOS |
 | [Unity Gallery](https://github.com/kxbuild/unity-gallery) | 10 Unity 6 demos exported to iOS |
 | [KXBuild App Templates](https://github.com/kxbuild/kxbuild-app-templates) | Project and target templates for `kxbuild project create` and `add-target` |
