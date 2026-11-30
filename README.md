@@ -6,11 +6,11 @@
 
 **English** · [简体中文](README_zh.md)
 
-**Build iOS apps from the command line on Windows, Linux and macOS**
+**Develop iOS apps on Windows, Linux and macOS with Swift, Flutter, React Native or any stack you already know**
 
-kxbuild is a build system for Xcode projects, in the role xcodebuild plays on a Mac.<br/>
-It reads .xcodeproj / .xcworkspace / Package.swift as they are, accepts xcodebuild's own command-line syntax,<br/>
-and produces signed .ipa files ready for the App Store. Runs on Windows, Linux and macOS. No Xcode required.
+Write, build, debug on a real iPhone and publish to the App Store, from VS Code, the terminal or your AI coding agent.<br/>
+Works with Swift, Objective-C, Flutter, React Native, Expo, uni-app, Kotlin Multiplatform, Unity, Godot, Cocos and Cordova projects.<br/>
+Existing .xcodeproj / .xcworkspace / Package.swift build as they are, with xcodebuild-compatible commands.
 
 <br/>
 
