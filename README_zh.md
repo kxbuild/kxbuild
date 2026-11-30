@@ -9,7 +9,7 @@
 **在 Windows、Linux、macOS 上开发 iOS App，用 Swift、Flutter、React Native 等你熟悉的技术**
 
 编写、构建、真机调试到上架 App Store，在 VS Code、命令行或 AI 编程助手里完成。<br/>
-支持 Swift、Objective-C、Flutter、React Native、Expo、uni-app、Kotlin Multiplatform、Unity、Godot、Cocos、Cordova 工程。<br/>
+支持 Swift、Objective-C、Flutter、React Native、Expo、uni-app、Kotlin Multiplatform、.NET MAUI、Unity、Godot、Cocos、Cordova 工程。<br/>
 现有 .xcodeproj / .xcworkspace / Package.swift 无需改动直接构建，兼容 xcodebuild 命令行语法。
 
 <br/>
@@ -49,6 +49,7 @@
 | <img src="https://cdn.simpleicons.org/expo/000020" width="18" /> **Expo** | [doc/zh/expo.md](doc/zh/expo.md) |
 | 🟢 **uni-app（HBuilderX）** | [doc/zh/uni-app.md](doc/zh/uni-app.md) |
 | <img src="https://cdn.simpleicons.org/kotlin/7F52FF" width="18" /> **Kotlin Multiplatform / Compose** | [doc/zh/kotlin-multiplatform.md](doc/zh/kotlin-multiplatform.md) |
+| <img src="https://cdn.simpleicons.org/dotnet/512BD4" width="18" /> **.NET MAUI / .NET for iOS**（Windows） | [doc/zh/dotnet-maui.md](doc/zh/dotnet-maui.md) |
 | <img src="https://cdn.simpleicons.org/unity/000000" width="18" /> **Unity**（导出的 Xcode 工程） | [doc/zh/unity.md](doc/zh/unity.md) |
 | <img src="https://cdn.simpleicons.org/godotengine/478CBF" width="18" /> **Godot**（导出的 Xcode 工程） | [doc/zh/godot.md](doc/zh/godot.md) |
 | <img src="https://cdn.simpleicons.org/cocos/55C2E1" width="18" /> **Cocos Creator / cocos2d-x** | [doc/zh/cocos2d-x.md](doc/zh/cocos2d-x.md) |
@@ -336,6 +337,7 @@ keychain 文件夹里没有工程要求的类型或团队的证书。补上对�
 | [React Native Gallery](https://github.com/kxbuild/react-native-gallery) | 16 个 React Native 内置组件与 API 示例 |
 | [Expo Gallery](https://github.com/kxbuild/expo-gallery) | 22 个 Expo SDK 模块：相机、传感器、定位、SQLite 等 |
 | [Kotlin Multiplatform Gallery](https://github.com/kxbuild/kotlin-multiplatform-gallery) | 21 个 Compose Multiplatform 示例：Material 3、列表、动画、Canvas、UIKit 与 MapKit 互操作、Ktor |
+| [.NET MAUI Gallery](https://github.com/kxbuild/maui-gallery) | 53 个 .NET MAUI 示例：布局、控件、CollectionView、图形、Blazor Hybrid、传感器、触感反馈、定位 |
 | [Godot Gallery](https://github.com/kxbuild/godot-gallery) | 10 个 Godot 4 示例，导出为 iOS 工程 |
 | [Unity Gallery](https://github.com/kxbuild/unity-gallery) | 10 个 Unity 6 示例，导出为 iOS 工程 |
 | [KXBuild 应用模板](https://github.com/kxbuild/kxbuild-app-templates) | `kxbuild project create` 和 `add-target` 使用的项目与 target 模板 |

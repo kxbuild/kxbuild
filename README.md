@@ -9,7 +9,7 @@
 **Develop iOS apps on Windows, Linux and macOS with Swift, Flutter, React Native or any stack you already know**
 
 Write, build, debug on a real iPhone and publish to the App Store, from VS Code, the terminal or your AI coding agent.<br/>
-Works with Swift, Objective-C, Flutter, React Native, Expo, uni-app, Kotlin Multiplatform, Unity, Godot, Cocos and Cordova projects.<br/>
+Works with Swift, Objective-C, Flutter, React Native, Expo, uni-app, Kotlin Multiplatform, .NET MAUI, Unity, Godot, Cocos and Cordova projects.<br/>
 Existing .xcodeproj / .xcworkspace / Package.swift build as they are, with xcodebuild-compatible commands.
 
 <br/>
@@ -49,6 +49,7 @@ Each guide shows how to prepare and build that kind of project with the `kxbuild
 | <img src="https://cdn.simpleicons.org/expo/000020" width="18" /> **Expo** | [doc/en/expo.md](doc/en/expo.md) |
 | 🟢 **uni-app (HBuilderX)** | [doc/en/uni-app.md](doc/en/uni-app.md) |
 | <img src="https://cdn.simpleicons.org/kotlin/7F52FF" width="18" /> **Kotlin Multiplatform / Compose** | [doc/en/kotlin-multiplatform.md](doc/en/kotlin-multiplatform.md) |
+| <img src="https://cdn.simpleicons.org/dotnet/512BD4" width="18" /> **.NET MAUI / .NET for iOS** (Windows) | [doc/en/dotnet-maui.md](doc/en/dotnet-maui.md) |
 | <img src="https://cdn.simpleicons.org/unity/000000" width="18" /> **Unity** (exported Xcode project) | [doc/en/unity.md](doc/en/unity.md) |
 | <img src="https://cdn.simpleicons.org/godotengine/478CBF" width="18" /> **Godot** (exported Xcode project) | [doc/en/godot.md](doc/en/godot.md) |
 | <img src="https://cdn.simpleicons.org/cocos/55C2E1" width="18" /> **Cocos Creator / cocos2d-x** | [doc/en/cocos2d-x.md](doc/en/cocos2d-x.md) |
@@ -336,6 +337,7 @@ These sample apps build and run on iPhone with kxbuild from Windows, Linux or ma
 | [React Native Gallery](https://github.com/kxbuild/react-native-gallery) | 16 demos of React Native's built-in components and APIs |
 | [Expo Gallery](https://github.com/kxbuild/expo-gallery) | 22 Expo SDK modules: camera, sensors, location, SQLite and more |
 | [Kotlin Multiplatform Gallery](https://github.com/kxbuild/kotlin-multiplatform-gallery) | 21 Compose Multiplatform demos: Material 3, lists, animation, Canvas, UIKit and MapKit interop, Ktor |
+| [.NET MAUI Gallery](https://github.com/kxbuild/maui-gallery) | 53 .NET MAUI demos: layouts, controls, CollectionView, shapes, Blazor Hybrid, sensors, haptics, geolocation |
 | [Godot Gallery](https://github.com/kxbuild/godot-gallery) | 10 Godot 4 demos exported to iOS |
 | [Unity Gallery](https://github.com/kxbuild/unity-gallery) | 10 Unity 6 demos exported to iOS |
 | [KXBuild App Templates](https://github.com/kxbuild/kxbuild-app-templates) | Project and target templates for `kxbuild project create` and `add-target` |
