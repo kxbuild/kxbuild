@@ -6,11 +6,11 @@
 
 [English](README.md) · **简体中文**
 
-**在 Windows、Linux、macOS 上用命令行构建 iOS App**
+**在 Windows、Linux、macOS 上开发 iOS App，用 Swift、Flutter、React Native 等你熟悉的技术**
 
-kxbuild 是面向 Xcode 工程的编译系统，作用相当于 Mac 上的 xcodebuild。<br/>
-直接读取 .xcodeproj / .xcworkspace / Package.swift，兼容 xcodebuild 命令行语法，<br/>
-产出可提交 App Store 的已签名 .ipa。支持 Windows、Linux、macOS，无需安装 Xcode。
+编写、构建、真机调试到上架 App Store，在 VS Code、命令行或 AI 编程助手里完成。<br/>
+支持 Swift、Objective-C、Flutter、React Native、Expo、uni-app、Kotlin Multiplatform、Unity、Godot、Cocos、Cordova 工程。<br/>
+现有 .xcodeproj / .xcworkspace / Package.swift 无需改动直接构建，兼容 xcodebuild 命令行语法。
 
 <br/>
 
