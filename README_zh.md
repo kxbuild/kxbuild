@@ -35,14 +35,6 @@
 | 🤖 **适合脚本和 CI** | `--json` 每行输出一个 JSON 事件，退出码遵循 0 成功、非 0 失败 |
 | ✍️ **任意编辑器** | 在终端、CI 流水线或任何你习惯的编辑器里使用，工程里不需要额外配置 |
 
-## 🖥️ 支持平台
-
-| 系统 | 版本 | 构建 | 签名 | 安装到 iPhone |
-|:---:|:---:|:---:|:---:|:---:|
-| <img src="images/windows.svg" width="18" /> **Windows** | Windows 10 / 11（推荐 WSL） | ✅ | ✅ | ✅ |
-| <img src="https://cdn.simpleicons.org/linux/000000" width="18" /> **Linux** | 主流发行版 / WSL | ✅ | ✅ | ✅ |
-| <img src="https://cdn.simpleicons.org/apple/000000" width="18" /> **macOS** | macOS | ✅ | ✅ | ✅ |
-
 ## 🧱 支持的工程类型
 
 每篇文档介绍如何用 `kxbuild` 命令行准备并构建该类工程。
@@ -343,6 +335,7 @@ keychain 文件夹里没有工程要求的类型或团队的证书。补上对�
 | [Flutter Gallery](https://github.com/kxbuild/flutter-gallery) | Material 与 Cupertino 组件，外加四个完整示例应用 |
 | [React Native Gallery](https://github.com/kxbuild/react-native-gallery) | 16 个 React Native 内置组件与 API 示例 |
 | [Expo Gallery](https://github.com/kxbuild/expo-gallery) | 22 个 Expo SDK 模块：相机、传感器、定位、SQLite 等 |
+| [Kotlin Multiplatform Gallery](https://github.com/kxbuild/kotlin-multiplatform-gallery) | 21 个 Compose Multiplatform 示例：Material 3、列表、动画、Canvas、UIKit 与 MapKit 互操作、Ktor |
 | [Godot Gallery](https://github.com/kxbuild/godot-gallery) | 10 个 Godot 4 示例，导出为 iOS 工程 |
 | [Unity Gallery](https://github.com/kxbuild/unity-gallery) | 10 个 Unity 6 示例，导出为 iOS 工程 |
 | [KXBuild 应用模板](https://github.com/kxbuild/kxbuild-app-templates) | `kxbuild project create` 和 `add-target` 使用的项目与 target 模板 |
