@@ -25,7 +25,7 @@ pod --version
 新工程可以用自带 Podfile 的模板，创建后会自动执行 `pod install`，然后直接跳到第 4 步。
 
 ```shell
-kxbuild project create -t app_swift_cocoapods -n MyApp -b com.example.myapp -o D:\projects
+kxbuild project create -t app-swift-cocoapods -n MyApp -b com.example.myapp -o D:\projects
 ```
 
 已有工程还没有 Podfile 时，在 .xcodeproj 所在目录创建一个；已经有 Podfile 的直接进入下一步。

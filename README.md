@@ -107,7 +107,7 @@ To update later, run `kxbuild doctor` again. It installs the newest kxbuild, the
 **1. Create a project** (skip this for an existing project)
 
 ```shell
-kxbuild project create -t app_swiftui -n MyApp -b com.example.myapp -o D:\projects
+kxbuild project create -t app-swiftui -n MyApp -b com.example.myapp -o D:\projects
 ```
 
 `kxbuild project templates` lists all templates: SwiftUI, UIKit, Objective-C, CocoaPods, Flutter, React Native, Expo, frameworks and static libraries.

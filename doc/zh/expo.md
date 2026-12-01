@@ -19,7 +19,7 @@ node --version
 已有工程可跳过。否则用模板创建（依次执行 `create-expo-app`、`expo prebuild` 和 `pod install`）。父目录路径尽量短，依赖目录层级很深。
 
 ```shell
-kxbuild project create -t expo_app -n expohello -b com.example.expohello -o D:\work
+kxbuild project create -t app-expo -n expohello -b com.example.expohello -o D:\work
 ```
 
 ### 3. 对工程运行 doctor

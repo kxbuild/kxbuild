@@ -19,7 +19,7 @@ node --version
 Skip this step for an existing project. Otherwise create one from the template, which runs `create-expo-app`, `expo prebuild` and `pod install`. Keep the parent path short, because the dependency folders nest deeply.
 
 ```shell
-kxbuild project create -t expo_app -n expohello -b com.example.expohello -o D:\work
+kxbuild project create -t app-expo -n expohello -b com.example.expohello -o D:\work
 ```
 
 ### 3. Run doctor on the project

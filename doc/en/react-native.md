@@ -19,7 +19,7 @@ node --version
 Skip this step for an existing project. Otherwise create one from the template, which initializes it with the React Native Community CLI. Keep the parent path short, because the dependency folders nest deeply.
 
 ```shell
-kxbuild project create -t react_native_app -n rnhello -b com.example.rnhello -o D:\work
+kxbuild project create -t app-react-native -n rnhello -b com.example.rnhello -o D:\work
 ```
 
 ### 3. Run doctor on the project

@@ -8,10 +8,10 @@ kxbuild 在 Windows、Linux、macOS 上构建 Objective-C iOS 工程，完成签
 
 ### 1. 创建工程
 
-已有工程可跳过。否则用 Objective-C 模板（`app_objc`）创建；Objective-C + Swift 混编工程用 `app_objc_swift`。
+已有工程可跳过。否则用 Objective-C 模板（`app-objc`）创建；Objective-C + Swift 混编工程用 `app-objc-swift`。
 
 ```shell
-kxbuild project create -t app_objc -n MyApp -b com.example.myapp -o D:\projects
+kxbuild project create -t app-objc -n MyApp -b com.example.myapp -o D:\projects
 ```
 
 ### 2. 运行 doctor
