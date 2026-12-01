@@ -102,7 +102,7 @@ Icon Composer 的 `.icon` 文件也有专门的编辑器。
 快速上手第 1 步装好的 `kxbuild` 和 `kxdevice` 在任何终端里都能用，包括 VS Code 的集成终端。从新建项目到在 iPhone 上运行：
 
 ```shell
-kxbuild project create -t app_swiftui -n MyApp -b com.example.myapp   # 新建项目，生成 MyApp 文件夹
+kxbuild project create -t app-swiftui -n MyApp -b com.example.myapp   # 新建项目，生成 MyApp 文件夹
 cd MyApp                                      # 把证书和描述文件放进这里的 keychain 文件夹
 kxdevice device list                          # 确认 iPhone 已连接，第一列是 UDID
 kxbuild build MyApp.xcodeproj --install       # 构建、签名并安装到 iPhone

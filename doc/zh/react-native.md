@@ -19,7 +19,7 @@ node --version
 已有工程可跳过。否则用模板创建（使用 React Native Community CLI 初始化）。父目录路径尽量短，依赖目录层级很深。
 
 ```shell
-kxbuild project create -t react_native_app -n rnhello -b com.example.rnhello -o D:\work
+kxbuild project create -t app-react-native -n rnhello -b com.example.rnhello -o D:\work
 ```
 
 ### 3. 对工程运行 doctor

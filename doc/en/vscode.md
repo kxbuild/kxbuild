@@ -102,7 +102,7 @@ For signing, put your .p12 certificate, its password file and the .mobileprovisi
 The `kxbuild` and `kxdevice` commands installed in step 1 of the walkthrough work in any terminal, including the VS Code integrated terminal. From a new project to the app running on your iPhone:
 
 ```shell
-kxbuild project create -t app_swiftui -n MyApp -b com.example.myapp   # create the project in a MyApp folder
+kxbuild project create -t app-swiftui -n MyApp -b com.example.myapp   # create the project in a MyApp folder
 cd MyApp                                      # put your certificate and profile in the keychain folder here
 kxdevice device list                          # check the iPhone is connected; the first column is the UDID
 kxbuild build MyApp.xcodeproj --install       # build, sign and install on the iPhone

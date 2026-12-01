@@ -14,10 +14,10 @@ A project with an .xcodeproj or .xcworkspace. Swift package dependencies are res
 
 ### 1. Create a project
 
-Skip this step for an existing project. Otherwise create one from the SwiftUI (`app_swiftui`) or UIKit (`app_swift`) template.
+Skip this step for an existing project. Otherwise create one from the SwiftUI (`app-swiftui`) or UIKit (`app-swift`) template.
 
 ```shell
-kxbuild project create -t app_swiftui -n MyApp -b com.example.myapp -o D:\projects
+kxbuild project create -t app-swiftui -n MyApp -b com.example.myapp -o D:\projects
 ```
 
 ### 2. Run doctor

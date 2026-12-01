@@ -19,7 +19,7 @@ flutter --version
 已有工程可跳过。否则用 `flutter create` 创建，或使用 kxbuild 模板（它会执行 `flutter create` 并设置 Runner Target 的 Bundle ID）：
 
 ```shell
-kxbuild project create -t flutter_app -n myflutterapp -b com.example.myflutterapp -o D:\work
+kxbuild project create -t app-flutter -n myflutterapp -b com.example.myflutterapp -o D:\work
 ```
 
 ### 3. 对工程运行 doctor

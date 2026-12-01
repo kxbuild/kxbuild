@@ -19,7 +19,7 @@ flutter --version
 Skip this step for an existing project. Otherwise create one with `flutter create`, or from the kxbuild template, which runs `flutter create` and sets the bundle ID on the Runner target.
 
 ```shell
-kxbuild project create -t flutter_app -n myflutterapp -b com.example.myflutterapp -o D:\work
+kxbuild project create -t app-flutter -n myflutterapp -b com.example.myflutterapp -o D:\work
 ```
 
 ### 3. Run doctor on the project

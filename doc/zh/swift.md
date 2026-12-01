@@ -14,10 +14,10 @@ Swift 工程分两类：[Xcode 工程](#xcode)和只有 Package.swift 的[独立
 
 ### 1. 创建工程
 
-已有工程可跳过。否则用 SwiftUI（`app_swiftui`）或 UIKit（`app_swift`）模板创建：
+已有工程可跳过。否则用 SwiftUI（`app-swiftui`）或 UIKit（`app-swift`）模板创建：
 
 ```shell
-kxbuild project create -t app_swiftui -n MyApp -b com.example.myapp -o D:\projects
+kxbuild project create -t app-swiftui -n MyApp -b com.example.myapp -o D:\projects
 ```
 
 ### 2. 运行 doctor

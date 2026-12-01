@@ -8,10 +8,10 @@ kxbuild builds Objective-C iOS projects on Windows, Linux and macOS, signs them 
 
 ### 1. Create a project
 
-Skip this step for an existing project. Otherwise create one from the Objective-C template (`app_objc`), or `app_objc_swift` for a mixed Objective-C + Swift project.
+Skip this step for an existing project. Otherwise create one from the Objective-C template (`app-objc`), or `app-objc-swift` for a mixed Objective-C + Swift project.
 
 ```shell
-kxbuild project create -t app_objc -n MyApp -b com.example.myapp -o D:\projects
+kxbuild project create -t app-objc -n MyApp -b com.example.myapp -o D:\projects
 ```
 
 ### 2. Run doctor

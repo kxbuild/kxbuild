@@ -107,7 +107,7 @@ kxbuild doctor
 **1. 创建工程**（已有工程可跳过）
 
 ```shell
-kxbuild project create -t app_swiftui -n MyApp -b com.example.myapp -o D:\projects
+kxbuild project create -t app-swiftui -n MyApp -b com.example.myapp -o D:\projects
 ```
 
 `kxbuild project templates` 列出全部模板：SwiftUI、UIKit、Objective-C、CocoaPods、Flutter、React Native、Expo、Framework 和静态库。
