@@ -78,11 +78,11 @@ Icon Composer `.icon` files open in their own editor too.
 
 ![Cordova page change on the iPhone](../../images/vscode/stack-cordova.gif)
 
-**uni-app** — export the Xcode project with the [HBuilderX plugin](https://www.kxbuild.net/stacks/uni-app.html#hbuilderx), then open it here to run and debug the native layer on the iPhone:
+**uni-app** — export the Xcode project with the [HBuilderX plugin](https://www.kxapp.com/stacks/uni-app.html#hbuilderx), then open it here to run and debug the native layer on the iPhone:
 
 ![A uni-app project exported and running on the iPhone](../../images/vscode/stack-uniapp.gif)
 
-Step-by-step video tutorials for each stack are on [kxbuild.net](https://www.kxbuild.net).
+Step-by-step video tutorials for each stack are on [kxapp.com](https://www.kxapp.com).
 
 ## Getting started
 
@@ -178,6 +178,6 @@ KXBuild works with NVDA, JAWS, Windows Narrator, Orca and VoiceOver.
 
 ## Links
 
-- Website and tutorials: [kxbuild.net](https://www.kxbuild.net)
+- Website and tutorials: [kxapp.com](https://www.kxapp.com)
 - Command-line guides for every project type: [github.com/kxbuild/kxbuild](../../README.md)
 - Report a problem: [Issues](https://github.com/kxbuild/kxbuild/issues)

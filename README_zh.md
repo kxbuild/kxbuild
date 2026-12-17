@@ -82,13 +82,13 @@ Claude Code、GitHub Copilot、Cursor、Codex、Windsurf 都能构建应用、�
 **Linux / macOS / WSL**
 
 ```shell
-curl -fsSL https://www.kxbuild.net/install.sh | bash
+curl -fsSL https://www.kxapp.com/install.sh | bash
 ```
 
 **Windows（PowerShell）**
 
 ```powershell
-irm https://www.kxbuild.net/install.ps1 | iex
+irm https://www.kxapp.com/install.ps1 | iex
 ```
 
 - 默认安装到 `~/kxbuild`（Windows 为 `%USERPROFILE%\kxbuild`），安装时会先询问，可输入其他绝对路径。安装脚本会设置 `KXBUILD_HOME` 并把其中的 `bin` 加入 `PATH`。
