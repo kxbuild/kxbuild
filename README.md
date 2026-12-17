@@ -82,13 +82,13 @@ Run the command for your OS and follow the prompts.
 **Linux / macOS / WSL**
 
 ```shell
-curl -fsSL https://www.kxbuild.net/install.sh | bash
+curl -fsSL https://www.kxapp.com/install.sh | bash
 ```
 
 **Windows (PowerShell)**
 
 ```powershell
-irm https://www.kxbuild.net/install.ps1 | iex
+irm https://www.kxapp.com/install.ps1 | iex
 ```
 
 - The default install directory is `~/kxbuild` (`%USERPROFILE%\kxbuild` on Windows). The installer asks first, so you can enter another absolute path. It sets `KXBUILD_HOME` and adds its `bin` folder to `PATH`.

@@ -78,11 +78,11 @@ Icon Composer 的 `.icon` 文件也有专门的编辑器。
 
 ![iPhone 上更新后的 Cordova 页面](../../images/vscode/stack-cordova.gif)
 
-**uni-app**：用 [HBuilderX 插件](https://www.kxbuild.net/zh/stacks/uni-app.html#hbuilderx)导出 Xcode 工程，在这里打开后到 iPhone 上运行，并调试原生层：
+**uni-app**：用 [HBuilderX 插件](https://www.kxapp.com/zh/stacks/uni-app.html#hbuilderx)导出 Xcode 工程，在这里打开后到 iPhone 上运行，并调试原生层：
 
 ![导出后在 iPhone 上运行的 uni-app 项目](../../images/vscode/stack-uniapp.gif)
 
-各技术栈的分步视频教程见 [kxbuild.net](https://www.kxbuild.net)。
+各技术栈的分步视频教程见 [kxapp.com](https://www.kxapp.com)。
 
 ## 快速上手
 
@@ -178,6 +178,6 @@ KXBuild 支持 NVDA、JAWS、Windows 讲述人、Orca 和 VoiceOver。
 
 ## 链接
 
-- 官网与教程：[kxbuild.net](https://www.kxbuild.net)
+- 官网与教程：[kxapp.com](https://www.kxapp.com)
 - 各类项目的命令行指南：[github.com/kxbuild/kxbuild](../../README_zh.md)
 - 反馈问题：[Issues](https://github.com/kxbuild/kxbuild/issues)
