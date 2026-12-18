@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="images/kxbuild-icon.svg" width="96" alt="kxbuild" />
+<img src="images/kxbuild-icon.svg" width="96" alt="kxapp" />
 
-# kxbuild
+# kxapp
 
 [English](README.md) · **简体中文**
 
@@ -37,7 +37,7 @@
 
 ## 🧱 支持的工程类型
 
-每篇文档介绍如何用 `kxbuild` 命令行准备并构建该类工程。
+每篇文档介绍如何用 `kxapp` 命令行准备并构建该类工程。
 
 | 工程类型 | 文档 |
 |---|---|
@@ -60,20 +60,20 @@
 
 ## 🧩 VS Code 插件
 
-**KXBuild** 插件把同样的构建能力带进 VS Code：按 F5 就能构建、签名、装到 iPhone，并停在你设的断点上。插件还提供不用先编译的代码补全，Info.plist、String Catalog、资源目录和工程设置的可视化编辑，以及 React Native 热更新。Windows、Linux、macOS 都能用。
+**KXApp** 插件把同样的构建能力带进 VS Code：按 F5 就能构建、签名、装到 iPhone，并停在你设的断点上。插件还提供不用先编译的代码补全，Info.plist、String Catalog、资源目录和工程设置的可视化编辑，以及 React Native 热更新。Windows、Linux、macOS 都能用。
 
 ![按 F5：应用在 iPhone 上启动，点一下就停在 VS Code 的断点上](images/vscode/hero.gif)
 
 安装方式任选其一：
 
-- **VS Code**：把 `vscode:extension/kxbuild.kxbuild` 粘贴到浏览器地址栏，会直接在 VS Code 中打开插件页；也可以在扩展视图（`Ctrl+Shift+X`）搜索 **KXBuild**，点击“安装”。
-- **Cursor、Windsurf、VSCodium 等使用 Open VSX 的编辑器**：从 [open-vsx.org/extension/kxbuild/kxbuild](https://open-vsx.org/extension/kxbuild/kxbuild) 安装，或在编辑器的扩展视图搜索 **KXBuild**。
+- **VS Code**：把 `vscode:extension/kxbuild.kxbuild` 粘贴到浏览器地址栏，会直接在 VS Code 中打开插件页；也可以在扩展视图（`Ctrl+Shift+X`）搜索 **KXApp**，点击“安装”。
+- **Cursor、Windsurf、VSCodium 等使用 Open VSX 的编辑器**：从 [open-vsx.org/extension/kxapp/kxapp](https://open-vsx.org/extension/kxapp/kxapp) 安装，或在编辑器的扩展视图搜索 **KXApp**。
 
 功能介绍、截图、命令行用法和 AI 提示词见 [doc/zh/vscode.md](doc/zh/vscode.md)。
 
 ## 🤖 AI 编码代理
 
-Claude Code、GitHub Copilot、Cursor、Codex、Windsurf 都能构建应用、装到你的 iPhone 上运行、读日志、截图、逐屏点按、用断点调试，还能上架到 App Store Connect：`kxbuild mcp` 和 `kxdevice mcp` 是 MCP 服务器，每条命令都有 `--json`，新建的项目自带 `AGENTS.md`，`kxstore skill --install user` 把上架命令（上传、元数据、截图、提审、TestFlight）教给代理。各代理的接入方法见 [doc/zh/ai-agents.md](doc/zh/ai-agents.md)。
+Claude Code、GitHub Copilot、Cursor、Codex、Windsurf 都能构建应用、装到你的 iPhone 上运行、读日志、截图、逐屏点按、用断点调试，还能上架到 App Store Connect：`kxapp mcp` 和 `kxdevice mcp` 是 MCP 服务器，每条命令都有 `--json`，新建的项目自带 `AGENTS.md`，`kxstore skill --install user` 把上架命令（上传、元数据、截图、提审、TestFlight）教给代理。各代理的接入方法见 [doc/zh/ai-agents.md](doc/zh/ai-agents.md)。
 
 ## 📥 安装
 
@@ -91,26 +91,26 @@ curl -fsSL https://www.kxapp.com/install.sh | bash
 irm https://www.kxapp.com/install.ps1 | iex
 ```
 
-- 默认安装到 `~/kxbuild`（Windows 为 `%USERPROFILE%\kxbuild`），安装时会先询问，可输入其他绝对路径。安装脚本会设置 `KXBUILD_HOME` 并把其中的 `bin` 加入 `PATH`。
+- 默认安装到 `~/kxapp`（Windows 为 `%USERPROFILE%\kxapp`），安装时会先询问，可输入其他绝对路径。安装脚本会设置 `KXAPP_HOME` 并把其中的 `bin` 加入 `PATH`。
 - Windows 上推荐在 WSL（Ubuntu）里安装。直接装在 Windows 上需要额外安装 Visual Studio C++ 生成工具（占用 10–20 GB），且 Windows 默认 260 字符的路径长度限制可能导致层级很深的工程编译失败。
 
 装完后**新开一个终端**检查环境，全部检查通过即可开始使用。
 
 ```shell
-kxbuild doctor
+kxapp doctor
 ```
 
-以后升级再执行一次 `kxbuild doctor`，它会安装最新版 kxbuild，再更新 SDK 和各组件。
+以后升级再执行一次 `kxapp doctor`，它会安装最新版 kxapp，再更新 SDK 和各组件。
 
 ## ⌨️ 快速开始
 
 **1. 创建工程**（已有工程可跳过）
 
 ```shell
-kxbuild project create -t app-swiftui -n MyApp -b com.example.myapp -o D:\projects
+kxapp project create -t app-swiftui -n MyApp -b com.example.myapp -o D:\projects
 ```
 
-`kxbuild project templates` 列出全部模板：SwiftUI、UIKit、Objective-C、CocoaPods、Flutter、React Native、Expo、Framework 和静态库。
+`kxapp project templates` 列出全部模板：SwiftUI、UIKit、Objective-C、CocoaPods、Flutter、React Native、Expo、Framework 和静态库。
 
 **2. 配置签名**
 
@@ -121,7 +121,7 @@ kxbuild project create -t app-swiftui -n MyApp -b com.example.myapp -o D:\projec
 用 USB 连接 iPhone，点「信任此电脑」，并打开开发者模式（设置 → 隐私与安全性 → 开发者模式），然后执行：
 
 ```shell
-kxbuild build D:\projects\MyApp\MyApp.xcodeproj --install
+kxapp build D:\projects\MyApp\MyApp.xcodeproj --install
 ```
 
 **4. 构建 App Store .ipa**
@@ -129,32 +129,32 @@ kxbuild build D:\projects\MyApp\MyApp.xcodeproj --install
 把 Apple Distribution 证书（.p12）和这个应用的 App Store 描述文件放到工程的 `keychain` 文件夹，然后：
 
 ```shell
-kxbuild build D:\projects\MyApp\MyApp.xcodeproj -c Release --export app-store
+kxapp build D:\projects\MyApp\MyApp.xcodeproj -c Release --export app-store
 ```
 
 安装包生成在工程目录下的 `build\MyApp.ipa`。用 kxstore（`kxstore build upload build\MyApp.ipa`）上传到 App Store Connect，TestFlight 和审核流程照常进行。
 
-## 🛠️ kxbuild 命令
+## 🛠️ kxapp 命令
 
 | 命令 | 作用 |
 |---|---|
-| `kxbuild doctor [工程]` | 升级 kxbuild 及其组件，然后检查并修复构建环境。带工程路径时还会准备该工程（Flutter、React Native、Expo、Kotlin Multiplatform、Cocos Creator、cocos2d-x 首次构建前必须执行） |
-| `kxbuild build <工程>` | 编译、链接、签名并打包 .xcodeproj、.xcworkspace 或含 Package.swift 的目录，可选安装到设备 |
-| `kxbuild run <工程>` | 构建应用，装到已连接的 iPhone 上并启动，可选收集应用日志、截图和视图层级 |
-| `kxbuild test <工程>` | 构建 Scheme 的测试并在已连接的 iOS 17+ 设备上运行（XCTest 与 Swift Testing） |
-| `kxbuild project resolve <工程>` | 解析 Swift Package 依赖 |
-| `kxbuild project …` | 查看、创建、编辑、转换 Xcode 工程：`info`、`templates`、`create`、`settings`、`add-setting`、`add-package`、`add-target`、`add-folder`、`add-resource`、`localization`、`spm2app`、`to-spm` |
-| `kxbuild license …` | 查看授权状态、申请试用或激活这台电脑：`status`、`trial`、`activate`、`refresh`、`deactivate` |
-| `kxbuild mcp` | 给 AI 编码代理用的 MCP 服务器，见 [doc/zh/ai-agents.md](doc/zh/ai-agents.md) |
-| `kxbuild version` | 显示版本信息 |
+| `kxapp doctor [工程]` | 升级 kxapp 及其组件，然后检查并修复构建环境。带工程路径时还会准备该工程（Flutter、React Native、Expo、Kotlin Multiplatform、Cocos Creator、cocos2d-x 首次构建前必须执行） |
+| `kxapp build <工程>` | 编译、链接、签名并打包 .xcodeproj、.xcworkspace 或含 Package.swift 的目录，可选安装到设备 |
+| `kxapp run <工程>` | 构建应用，装到已连接的 iPhone 上并启动，可选收集应用日志、截图和视图层级 |
+| `kxapp test <工程>` | 构建 Scheme 的测试并在已连接的 iOS 17+ 设备上运行（XCTest 与 Swift Testing） |
+| `kxapp project resolve <工程>` | 解析 Swift Package 依赖 |
+| `kxapp project …` | 查看、创建、编辑、转换 Xcode 工程：`info`、`templates`、`create`、`settings`、`add-setting`、`add-package`、`add-target`、`add-folder`、`add-resource`、`localization`、`spm2app`、`to-spm` |
+| `kxapp license …` | 查看授权状态、申请试用或激活这台电脑：`status`、`trial`、`activate`、`refresh`、`deactivate` |
+| `kxapp mcp` | 给 AI 编码代理用的 MCP 服务器，见 [doc/zh/ai-agents.md](doc/zh/ai-agents.md) |
+| `kxapp version` | 显示版本信息 |
 | `kxstore …` | 命令行上架 App Store Connect：`login` 用 API 密钥登录，`cert` / `profile` / `device` / `bundle` 签名资源，`build upload` 上传 ipa，`metadata`、`screenshot`、`review submit`、`testflight`、`iap`、`pricing`，或者一条 `kxstore release` 跑完整个流程；见 [doc/zh/ai-agents.md](doc/zh/ai-agents.md#5-用-kxstore-上架-app-store) |
 
 每个命令都支持 `--help`，可查看完整参数。
 
-### `kxbuild build` 参数
+### `kxapp build` 参数
 
 ```text
-kxbuild build <project.xcodeproj|project.xcworkspace|package dir> [flags]
+kxapp build <project.xcodeproj|project.xcworkspace|package dir> [flags]
 ```
 
 | 参数 | 说明 |
@@ -184,19 +184,19 @@ kxbuild build <project.xcodeproj|project.xcworkspace|package dir> [flags]
 
 | 目标 | 命令 |
 |---|---|
-| Debug 构建并装到 iPhone | `kxbuild build .\MyApp.xcodeproj --install` |
-| 生成上架用的 Release .ipa | `kxbuild build .\MyApp.xcodeproj -c Release --export app-store` |
-| 命令行指定发布证书 | `kxbuild build .\MyApp.xcodeproj -c Release -D CODE_SIGN_IDENTITY="Apple Distribution"` |
-| 本次构建指定版本号和 Build 号 | `kxbuild build .\MyApp.xcodeproj -D MARKETING_VERSION=1.2.0 -D CURRENT_PROJECT_VERSION=45` |
-| 只检查能否编译，不签名 | `kxbuild build .\MyApp.xcodeproj -D CODE_SIGNING_ALLOWED=NO` |
-| 用模拟器 SDK 检查编译 | `kxbuild build .\MyApp.xcodeproj --sdk iphonesimulator -D CODE_SIGNING_ALLOWED=NO` |
-| 只构建某个库 Target | `kxbuild build .\MyApp.xcodeproj -t MyKit --ignoreDependence` |
-| 重置 Swift Package 缓存 | `kxbuild project resolve .\MyApp.xcworkspace --force` |
-| 列出 Scheme、Target 和 Bundle ID | `kxbuild project info .\MyApp.xcodeproj` |
+| Debug 构建并装到 iPhone | `kxapp build .\MyApp.xcodeproj --install` |
+| 生成上架用的 Release .ipa | `kxapp build .\MyApp.xcodeproj -c Release --export app-store` |
+| 命令行指定发布证书 | `kxapp build .\MyApp.xcodeproj -c Release -D CODE_SIGN_IDENTITY="Apple Distribution"` |
+| 本次构建指定版本号和 Build 号 | `kxapp build .\MyApp.xcodeproj -D MARKETING_VERSION=1.2.0 -D CURRENT_PROJECT_VERSION=45` |
+| 只检查能否编译，不签名 | `kxapp build .\MyApp.xcodeproj -D CODE_SIGNING_ALLOWED=NO` |
+| 用模拟器 SDK 检查编译 | `kxapp build .\MyApp.xcodeproj --sdk iphonesimulator -D CODE_SIGNING_ALLOWED=NO` |
+| 只构建某个库 Target | `kxapp build .\MyApp.xcodeproj -t MyKit --ignoreDependence` |
+| 重置 Swift Package 缓存 | `kxapp project resolve .\MyApp.xcworkspace --force` |
+| 列出 Scheme、Target 和 Bundle ID | `kxapp project info .\MyApp.xcodeproj` |
 
-### `kxbuild run` 参数
+### `kxapp run` 参数
 
-`kxbuild run` 的构建参数与 `kxbuild build` 相同（`-s`、`-c`、`-D`、`--clean`、`-j`、`--explain`、`--no-cache` 和 Swift Package 参数），另外还有：
+`kxapp run` 的构建参数与 `kxapp build` 相同（`-s`、`-c`、`-D`、`--clean`、`-j`、`--explain`、`--no-cache` 和 Swift Package 参数），另外还有：
 
 | 参数 | 说明 |
 |---|---|
@@ -206,9 +206,9 @@ kxbuild build <project.xcodeproj|project.xcworkspace|package dir> [flags]
 | `--wait-logs D`、`--log-file FILE` | 启动后收集这么长时间的应用日志（os_log、Logger、NSLog），可写进每行一条 JSON 的文件 |
 | `--screenshot FILE`、`--view-hierarchy FILE` | 启动后截图保存为 PNG，视图层级保存为 JSON |
 
-### `kxbuild test` 参数
+### `kxapp test` 参数
 
-`kxbuild test` 在已连接的 iOS 17 及以上设备上运行，构建参数与 `kxbuild build` 相同，同样支持上面的 `--udid` 和 `--connection-type`，另外还有：
+`kxapp test` 在已连接的 iOS 17 及以上设备上运行，构建参数与 `kxapp build` 相同，同样支持上面的 `--udid` 和 `--connection-type`，另外还有：
 
 | 参数 | 说明 |
 |---|---|
@@ -221,7 +221,7 @@ kxbuild build <project.xcodeproj|project.xcworkspace|package dir> [flags]
 所有命令成功时退出码为 0，失败时为非 0。典型的 CI 发布构建命令：
 
 ```shell
-kxbuild build MyApp.xcworkspace -s MyApp -c Release --export app-store --clean --derivedDataDir ./out --skip-package-updates --ipa ./out/MyApp.ipa --json
+kxapp build MyApp.xcworkspace -s MyApp -c Release --export app-store --clean --derivedDataDir ./out --skip-package-updates --ipa ./out/MyApp.ipa --json
 ```
 
 加 `--json` 后，stdout 每行是一个 JSON 事件（`log`、`progress`、`diagnostic`，最后一个是 `result`）：
@@ -231,11 +231,11 @@ kxbuild build MyApp.xcworkspace -s MyApp -c Release --export app-store --clean -
 {"type":"result","command":"build","schemaVersion":1,"data":{"success":true,"duration":"1m12s","output":"…","products":["…"],"ipa":["out/MyApp.ipa"],"schemaVersion":1}}
 ```
 
-排查问题时不要加 `--json`，错误详情只在普通输出里显示。在 CI 中可设置环境变量 `KXBUILD_NO_UPDATE_CHECK` 关闭升级提示。
+排查问题时不要加 `--json`，错误详情只在普通输出里显示。在 CI 中可设置环境变量 `KXAPP_NO_UPDATE_CHECK` 关闭升级提示。
 
 ## 🔧 兼容 xcodebuild
 
-安装目录的 `bin` 下有与 macOS 同名的 `xcodebuild`、`xcrun`、`codesign`。React Native、Expo、Flutter、Cordova 的构建脚本以及你自己的脚本调用它们时，运行的就是 kxbuild 提供的版本，脚本无需修改。macOS 上系统自带的命令在 `PATH` 中优先，请直接使用 `kxbuild build`。
+安装目录的 `bin` 下有与 macOS 同名的 `xcodebuild`、`xcrun`、`codesign`。React Native、Expo、Flutter、Cordova 的构建脚本以及你自己的脚本调用它们时，运行的就是 kxapp 提供的版本，脚本无需修改。macOS 上系统自带的命令在 `PATH` 中优先，请直接使用 `kxapp build`。
 
 ```shell
 xcodebuild -workspace ios/MyApp.xcworkspace -scheme MyApp -configuration Debug -sdk iphoneos
@@ -255,7 +255,7 @@ xcrun --sdk iphoneos --show-sdk-path
 
 `-exportArchive` 按 ExportOptions.plist 的 `method`（`app-store-connect`、`release-testing`、`enterprise`、`debugging`，旧名字也认）用 `keychain` 里的证书和描述文件签名，把 .ipa 导出到 `-exportPath`。
 
-不支持：`analyze`、`docbuild`、`-create-xcframework`、本地化导入导出、平台组件下载。其他 xcodebuild 选项会被接受并忽略。退出码与 xcodebuild 一致：64 用法错误，65 构建失败或不支持的动作，66 输入文件不存在。要生成用于分发的 .ipa，请用 `kxbuild build -c Release --export app-store`。
+不支持：`analyze`、`docbuild`、`-create-xcframework`、本地化导入导出、平台组件下载。其他 xcodebuild 选项会被接受并忽略。退出码与 xcodebuild 一致：64 用法错误，65 构建失败或不支持的动作，66 输入文件不存在。要生成用于分发的 .ipa，请用 `kxapp build -c Release --export app-store`。
 
 `xcrun` 查找并运行 SDK 和工具链中的工具（`--show-sdk-path`、`--show-sdk-version`、`-f TOOL`、`xcrun clang …`）。`codesign` 的签名与校验参数、输出和退出码都与 macOS 一致。
 
@@ -263,7 +263,7 @@ xcrun --sdk iphoneos --show-sdk-path
 
 需要从 Apple 开发者账号获取 .p12 证书（含私钥）和 .mobileprovision 描述文件：开发测试用 Apple Development 证书 + 包含 iPhone UDID 的开发描述文件；上架用 Apple Distribution 证书 + App Store 描述文件。
 
-把它们放进 `keychain` 文件夹。工程根目录下的只对该工程生效，`KXBUILD_HOME` 下的对所有工程共享，两处的证书会合并；macOS 上还会使用系统钥匙串。
+把它们放进 `keychain` 文件夹。工程根目录下的只对该工程生效，`KXAPP_HOME` 下的对所有工程共享，两处的证书会合并；macOS 上还会使用系统钥匙串。
 
 ```text
 keychain/
@@ -285,12 +285,12 @@ distribution.p12=123456
 
 ## 📱 安装到设备
 
-kxbuild 会一并安装用于通过 USB 与 iPhone 通信的 `kxdevice`。
+kxapp 会一并安装用于通过 USB 与 iPhone 通信的 `kxdevice`。
 
 ```shell
 kxdevice doctor                   # 检查并修复设备支持（usbmuxd）
 kxdevice device list              # 第一列是 UDID
-kxbuild build .\MyApp.xcodeproj --install
+kxapp build .\MyApp.xcodeproj --install
 kxdevice install .\build\MyApp.ipa
 ```
 
@@ -305,7 +305,7 @@ kxdevice install .\build\MyApp.ipa
 
 ## 🔍 排查问题
 
-**安装后提示 `kxbuild: command not found`**
+**安装后提示 `kxapp: command not found`**
 
 新开一个终端让 `PATH` 生效。仍然不行时，检查安装目录下的 `bin` 是否在 `PATH` 中。
 
@@ -315,7 +315,7 @@ kxdevice install .\build\MyApp.ipa
 
 **Debug 构建链接失败：`undefined symbol: …vpfi`**
 
-开源 Swift 编译器逐文件编译时的已知问题。设置环境变量 `KXBUILD_SWIFT_WHOLE_MODULE=all`（或单次构建加 `-D KXBUILD_SWIFT_WHOLE_MODULE=all`），所有 Swift Target 改为整模块编译。
+开源 Swift 编译器逐文件编译时的已知问题。设置环境变量 `KXAPP_SWIFT_WHOLE_MODULE=all`（或单次构建加 `-D KXAPP_SWIFT_WHOLE_MODULE=all`），所有 Swift Target 改为整模块编译。
 
 **`No signing certificate matching '…' found`**
 
@@ -323,11 +323,11 @@ keychain 文件夹里没有工程要求的类型或团队的证书。补上对�
 
 **其他问题**
 
-执行 `kxbuild doctor -v`（与工程有关时带上工程路径）。它能修复大多数环境问题，其输出也是反馈问题时最有用的信息。
+执行 `kxapp doctor -v`（与工程有关时带上工程路径）。它能修复大多数环境问题，其输出也是反馈问题时最有用的信息。
 
 ## 🗂️ 示例应用与模板
 
-下面的示例应用都可以在 Windows、Linux、macOS 上用 kxbuild 直接编译并安装到 iPhone；新建项目用的模板也在单独的仓库里，欢迎提建议：
+下面的示例应用都可以在 Windows、Linux、macOS 上用 kxapp 直接编译并安装到 iPhone；新建项目用的模板也在单独的仓库里，欢迎提建议：
 
 | 仓库 | 内容 |
 | --- | --- |
@@ -340,14 +340,14 @@ keychain 文件夹里没有工程要求的类型或团队的证书。补上对�
 | [.NET MAUI Gallery](https://github.com/kxbuild/maui-gallery) | 53 个 .NET MAUI 示例：布局、控件、CollectionView、图形、Blazor Hybrid、传感器、触感反馈、定位 |
 | [Godot Gallery](https://github.com/kxbuild/godot-gallery) | 10 个 Godot 4 示例，导出为 iOS 工程 |
 | [Unity Gallery](https://github.com/kxbuild/unity-gallery) | 10 个 Unity 6 示例，导出为 iOS 工程 |
-| [KXBuild 应用模板](https://github.com/kxbuild/kxbuild-app-templates) | `kxbuild project create` 和 `add-target` 使用的项目与 target 模板 |
+| [KXApp 应用模板](https://github.com/kxbuild/kxbuild-app-templates) | `kxapp project create` 和 `add-target` 使用的项目与 target 模板 |
 
 ## 📣 反馈
 
 <div align="center">
 
 🐛 发现问题或有建议？[提交 Issue](../../issues/new)<br/>
-请附上 `kxbuild version` 和 `kxbuild doctor -v` 的输出，以及出错命令的完整日志。<br/>
+请附上 `kxapp version` 和 `kxapp doctor -v` 的输出，以及出错命令的完整日志。<br/>
 ⭐ 觉得有用？欢迎 [Star](../../stargazers) 本仓库，或 Watch 关注后续版本。
 
 

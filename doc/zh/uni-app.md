@@ -1,8 +1,8 @@
-# 用 kxbuild 构建 uni-app 工程的 iOS 应用
+# 用 kxapp 构建 uni-app 工程的 iOS 应用
 
 [English](../en/uni-app.md) · **简体中文**
 
-在 Windows 本地打包 HBuilderX uni-app 工程的 iOS 应用：不用云打包、不用排队。先用随 kxbuild 安装的 `uniapp2xcode` 把 uni-app 工程导出为 Xcode 工程，再像其他 iOS 工程一样构建。
+在 Windows 本地打包 HBuilderX uni-app 工程的 iOS 应用：不用云打包、不用排队。先用随 kxapp 安装的 `uniapp2xcode` 把 uni-app 工程导出为 Xcode 工程，再像其他 iOS 工程一样构建。
 
 ## 步骤
 
@@ -47,7 +47,7 @@ App 名称、版本、图标和权限描述来自 manifest.json；额外的 Info
 ### 3. 运行 doctor
 
 ```shell
-kxbuild doctor D:\work\myuniapp-ios\HBuilder-Hello\HBuilder-Hello.xcworkspace
+kxapp doctor D:\work\myuniapp-ios\HBuilder-Hello\HBuilder-Hello.xcworkspace
 ```
 
 ### 4. 构建并安装到 iPhone
@@ -55,7 +55,7 @@ kxbuild doctor D:\work\myuniapp-ios\HBuilder-Hello\HBuilder-Hello.xcworkspace
 配置好[签名](../../README_zh.md#-签名)，用 USB 连接 iPhone，然后执行：
 
 ```shell
-kxbuild build D:\work\myuniapp-ios\HBuilder-Hello\HBuilder-Hello.xcworkspace -s HBuilder --install
+kxapp build D:\work\myuniapp-ios\HBuilder-Hello\HBuilder-Hello.xcworkspace -s HBuilder --install
 ```
 
 之后在 HBuilderX 里改了页面，重新执行第 2 步的 `uniapp2xcode … --update`（只改页面时几秒完成），再执行上面的构建安装命令，手机上就是新页面。覆盖安装后 App 还显示旧页面时，先在手机上删掉 App 再装。
@@ -65,7 +65,7 @@ kxbuild build D:\work\myuniapp-ios\HBuilder-Hello\HBuilder-Hello.xcworkspace -s 
 用 Release 配置构建，在输出目录的 `HBuilder-Hello\build` 下得到以 App 名称命名的 .ipa。
 
 ```shell
-kxbuild build D:\work\myuniapp-ios\HBuilder-Hello\HBuilder-Hello.xcworkspace -s HBuilder -c Release
+kxapp build D:\work\myuniapp-ios\HBuilder-Hello\HBuilder-Hello.xcworkspace -s HBuilder -c Release
 ```
 
 ## 排查问题

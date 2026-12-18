@@ -1,8 +1,8 @@
-# Build the iOS app of a uni-app project with kxbuild
+# Build the iOS app of a uni-app project with kxapp
 
 **English** · [简体中文](../zh/uni-app.md)
 
-Package the iOS app of an HBuilderX uni-app project locally on Windows, with no cloud packaging and no queue. First export the uni-app project as an Xcode project with `uniapp2xcode`, which is installed with kxbuild, then build it like any other iOS project.
+Package the iOS app of an HBuilderX uni-app project locally on Windows, with no cloud packaging and no queue. First export the uni-app project as an Xcode project with `uniapp2xcode`, which is installed with kxapp, then build it like any other iOS project.
 
 ## Steps
 
@@ -47,7 +47,7 @@ The app name, version, icons and permission descriptions come from manifest.json
 ### 3. Run doctor
 
 ```shell
-kxbuild doctor D:\work\myuniapp-ios\HBuilder-Hello\HBuilder-Hello.xcworkspace
+kxapp doctor D:\work\myuniapp-ios\HBuilder-Hello\HBuilder-Hello.xcworkspace
 ```
 
 ### 4. Build and install on the iPhone
@@ -55,7 +55,7 @@ kxbuild doctor D:\work\myuniapp-ios\HBuilder-Hello\HBuilder-Hello.xcworkspace
 Set up [signing](../../README.md#-signing), connect the iPhone over USB, then:
 
 ```shell
-kxbuild build D:\work\myuniapp-ios\HBuilder-Hello\HBuilder-Hello.xcworkspace -s HBuilder --install
+kxapp build D:\work\myuniapp-ios\HBuilder-Hello\HBuilder-Hello.xcworkspace -s HBuilder --install
 ```
 
 After changing pages in HBuilderX, run step 2's `uniapp2xcode … --update` again (seconds when only pages changed), then the build-and-install command above, and the phone shows the new pages. If the app still shows the old pages after an overwrite install, delete it on the phone first and install again.
@@ -65,7 +65,7 @@ After changing pages in HBuilderX, run step 2's `uniapp2xcode … --update` agai
 Build with the Release configuration to get an .ipa named after your app under `HBuilder-Hello\build` in the output folder.
 
 ```shell
-kxbuild build D:\work\myuniapp-ios\HBuilder-Hello\HBuilder-Hello.xcworkspace -s HBuilder -c Release
+kxapp build D:\work\myuniapp-ios\HBuilder-Hello\HBuilder-Hello.xcworkspace -s HBuilder -c Release
 ```
 
 ## Troubleshooting

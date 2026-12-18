@@ -1,8 +1,8 @@
-# Build CocoaPods iOS projects with kxbuild
+# Build CocoaPods iOS projects with kxapp
 
 **English** · [简体中文](../zh/cocoapods.md)
 
-iOS projects that use CocoaPods keep managing dependencies with `pod`, and kxbuild builds the workspace that `pod install` generates, on Windows, Linux or macOS. CocoaPods is installed along with kxbuild, so `pod` runs in any terminal. Your Podfile and project need no changes, whether the project is Swift or Objective-C.
+iOS projects that use CocoaPods keep managing dependencies with `pod`, and kxapp builds the workspace that `pod install` generates, on Windows, Linux or macOS. CocoaPods is installed along with kxapp, so `pod` runs in any terminal. Your Podfile and project need no changes, whether the project is Swift or Objective-C.
 
 ## Steps
 
@@ -11,7 +11,7 @@ iOS projects that use CocoaPods keep managing dependencies with `pod`, and kxbui
 Doctor checks CocoaPods and installs it if it's missing.
 
 ```shell
-kxbuild doctor
+kxapp doctor
 ```
 
 When it finishes, open a new terminal. If this prints a version number, you're ready.
@@ -25,7 +25,7 @@ pod --version
 For a new project, use the template that comes with a Podfile. It runs `pod install` after creating the project, so you can skip to step 4.
 
 ```shell
-kxbuild project create -t app-swift-cocoapods -n MyApp -b com.example.myapp -o D:\projects
+kxapp project create -t app-swift-cocoapods -n MyApp -b com.example.myapp -o D:\projects
 ```
 
 If an existing project has no Podfile yet, create one in the folder containing the .xcodeproj. If it already has one, go to the next step.
@@ -61,7 +61,7 @@ From now on, build the **.xcworkspace**. The .xcodeproj can't find the libraries
 Set up [signing](../../README.md#-signing), connect the iPhone over USB, then:
 
 ```shell
-kxbuild build .\MyApp.xcworkspace --install
+kxapp build .\MyApp.xcworkspace --install
 ```
 
 ### 5. Release
@@ -69,7 +69,7 @@ kxbuild build .\MyApp.xcworkspace --install
 Build the workspace with the Release configuration to get `build\MyApp.ipa` in the project folder.
 
 ```shell
-kxbuild build .\MyApp.xcworkspace -c Release
+kxapp build .\MyApp.xcworkspace -c Release
 ```
 
 ## Update dependencies

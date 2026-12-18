@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="images/kxbuild-icon.svg" width="96" alt="kxbuild" />
+<img src="images/kxbuild-icon.svg" width="96" alt="kxapp" />
 
-# kxbuild
+# kxapp
 
 **English** · [简体中文](README_zh.md)
 
@@ -37,7 +37,7 @@ Existing .xcodeproj / .xcworkspace / Package.swift build as they are, with xcode
 
 ## 🧱 Supported Project Types
 
-Each guide shows how to prepare and build that kind of project with the `kxbuild` command line.
+Each guide shows how to prepare and build that kind of project with the `kxapp` command line.
 
 | Project type | Guide |
 |---|---|
@@ -60,20 +60,20 @@ C and C++ sources inside any of these projects build as part of the project.
 
 ## 🧩 VS Code Extension
 
-The **KXBuild** extension brings the same builds into VS Code: press F5 to build, sign, install on the iPhone and stop at your breakpoints. It adds code completion before the first build, visual editors for Info.plist, String Catalogs, asset catalogs and project settings, and React Native Fast Refresh. It works on Windows, Linux and macOS.
+The **KXApp** extension brings the same builds into VS Code: press F5 to build, sign, install on the iPhone and stop at your breakpoints. It adds code completion before the first build, visual editors for Info.plist, String Catalogs, asset catalogs and project settings, and React Native Fast Refresh. It works on Windows, Linux and macOS.
 
 ![Press F5: the app starts on the iPhone, a tap stops it at a breakpoint in VS Code](images/vscode/hero.gif)
 
 Install it in either of these ways:
 
-- **VS Code**: paste `vscode:extension/kxbuild.kxbuild` into your browser's address bar to open the extension page in VS Code, or search for **KXBuild** in the Extensions view (`Ctrl+Shift+X`) and click *Install*.
-- **Cursor, Windsurf, VSCodium and other editors that use Open VSX**: install it from [open-vsx.org/extension/kxbuild/kxbuild](https://open-vsx.org/extension/kxbuild/kxbuild), or search for **KXBuild** in the editor's Extensions view.
+- **VS Code**: paste `vscode:extension/kxbuild.kxbuild` into your browser's address bar to open the extension page in VS Code, or search for **KXApp** in the Extensions view (`Ctrl+Shift+X`) and click *Install*.
+- **Cursor, Windsurf, VSCodium and other editors that use Open VSX**: install it from [open-vsx.org/extension/kxapp/kxapp](https://open-vsx.org/extension/kxapp/kxapp), or search for **KXApp** in the editor's Extensions view.
 
 Features, screenshots, command-line usage and AI prompts are in [doc/en/vscode.md](doc/en/vscode.md).
 
 ## 🤖 AI Coding Agents
 
-Claude Code, GitHub Copilot, Cursor, Codex and Windsurf can build the app, run it on your iPhone, read its logs, take screenshots, tap through the screens, debug with breakpoints and publish to App Store Connect: `kxbuild mcp` and `kxdevice mcp` are MCP servers, every command has `--json`, new projects carry an `AGENTS.md`, and `kxstore skill --install user` teaches the agent the App Store commands (upload, metadata, screenshots, review, TestFlight). Setup for each agent is in [doc/en/ai-agents.md](doc/en/ai-agents.md).
+Claude Code, GitHub Copilot, Cursor, Codex and Windsurf can build the app, run it on your iPhone, read its logs, take screenshots, tap through the screens, debug with breakpoints and publish to App Store Connect: `kxapp mcp` and `kxdevice mcp` are MCP servers, every command has `--json`, new projects carry an `AGENTS.md`, and `kxstore skill --install user` teaches the agent the App Store commands (upload, metadata, screenshots, review, TestFlight). Setup for each agent is in [doc/en/ai-agents.md](doc/en/ai-agents.md).
 
 ## 📥 Install
 
@@ -91,26 +91,26 @@ curl -fsSL https://www.kxapp.com/install.sh | bash
 irm https://www.kxapp.com/install.ps1 | iex
 ```
 
-- The default install directory is `~/kxbuild` (`%USERPROFILE%\kxbuild` on Windows). The installer asks first, so you can enter another absolute path. It sets `KXBUILD_HOME` and adds its `bin` folder to `PATH`.
+- The default install directory is `~/kxapp` (`%USERPROFILE%\kxapp` on Windows). The installer asks first, so you can enter another absolute path. It sets `KXAPP_HOME` and adds its `bin` folder to `PATH`.
 - On Windows, installing inside WSL (Ubuntu) is recommended. A native Windows install also sets up the Visual Studio C++ Build Tools (10–20 GB), and Windows' 260-character path limit can break builds of deeply nested projects.
 
 Then open a **new** terminal and check the environment. You're ready when every check passes.
 
 ```shell
-kxbuild doctor
+kxapp doctor
 ```
 
-To update later, run `kxbuild doctor` again. It installs the newest kxbuild, then updates the SDKs and components.
+To update later, run `kxapp doctor` again. It installs the newest kxapp, then updates the SDKs and components.
 
 ## ⌨️ Quick Start
 
 **1. Create a project** (skip this for an existing project)
 
 ```shell
-kxbuild project create -t app-swiftui -n MyApp -b com.example.myapp -o D:\projects
+kxapp project create -t app-swiftui -n MyApp -b com.example.myapp -o D:\projects
 ```
 
-`kxbuild project templates` lists all templates: SwiftUI, UIKit, Objective-C, CocoaPods, Flutter, React Native, Expo, frameworks and static libraries.
+`kxapp project templates` lists all templates: SwiftUI, UIKit, Objective-C, CocoaPods, Flutter, React Native, Expo, frameworks and static libraries.
 
 **2. Set up signing**
 
@@ -121,7 +121,7 @@ Put your .p12 certificate and .mobileprovision profile in a `keychain` folder in
 Connect the iPhone over USB, tap *Trust This Computer*, and turn on Developer Mode (Settings → Privacy & Security → Developer Mode). Then:
 
 ```shell
-kxbuild build D:\projects\MyApp\MyApp.xcodeproj --install
+kxapp build D:\projects\MyApp\MyApp.xcodeproj --install
 ```
 
 **4. Build an App Store .ipa**
@@ -129,32 +129,32 @@ kxbuild build D:\projects\MyApp\MyApp.xcodeproj --install
 Put your Apple Distribution certificate (.p12) and the app's App Store provisioning profile in the project's `keychain` folder, then:
 
 ```shell
-kxbuild build D:\projects\MyApp\MyApp.xcodeproj -c Release --export app-store
+kxapp build D:\projects\MyApp\MyApp.xcodeproj -c Release --export app-store
 ```
 
 The package is written to `build\MyApp.ipa` in the project folder. Upload it to App Store Connect with kxstore (`kxstore build upload build\MyApp.ipa`); TestFlight and App Review work as usual.
 
-## 🛠️ kxbuild Commands
+## 🛠️ kxapp Commands
 
 | Command | What it does |
 |---|---|
-| `kxbuild doctor [project]` | Updates kxbuild and its components, then checks and fixes the build environment. With a project path, also prepares that project (Flutter, React Native, Expo, Kotlin Multiplatform, Cocos Creator and cocos2d-x need this before their first build) |
-| `kxbuild build <project>` | Compiles, links, signs and packages an .xcodeproj, .xcworkspace or Package.swift folder, optionally installing it on a device |
-| `kxbuild run <project>` | Builds the app, installs it on the connected iPhone and launches it; optionally collects its logs, a screenshot and its view hierarchy |
-| `kxbuild test <project>` | Builds a scheme's tests and runs them on a connected iOS 17+ device (XCTest and Swift Testing) |
-| `kxbuild project resolve <project>` | Resolves Swift package dependencies |
-| `kxbuild project …` | Inspects, creates, edits and converts Xcode projects: `info`, `templates`, `create`, `settings`, `add-setting`, `add-package`, `add-target`, `add-folder`, `add-resource`, `localization`, `spm2app`, `to-spm` |
-| `kxbuild license …` | Shows the license state, starts a trial or activates this computer: `status`, `trial`, `activate`, `refresh`, `deactivate` |
-| `kxbuild mcp` | MCP server for AI coding agents, see [doc/en/ai-agents.md](doc/en/ai-agents.md) |
-| `kxbuild version` | Prints version information |
+| `kxapp doctor [project]` | Updates kxapp and its components, then checks and fixes the build environment. With a project path, also prepares that project (Flutter, React Native, Expo, Kotlin Multiplatform, Cocos Creator and cocos2d-x need this before their first build) |
+| `kxapp build <project>` | Compiles, links, signs and packages an .xcodeproj, .xcworkspace or Package.swift folder, optionally installing it on a device |
+| `kxapp run <project>` | Builds the app, installs it on the connected iPhone and launches it; optionally collects its logs, a screenshot and its view hierarchy |
+| `kxapp test <project>` | Builds a scheme's tests and runs them on a connected iOS 17+ device (XCTest and Swift Testing) |
+| `kxapp project resolve <project>` | Resolves Swift package dependencies |
+| `kxapp project …` | Inspects, creates, edits and converts Xcode projects: `info`, `templates`, `create`, `settings`, `add-setting`, `add-package`, `add-target`, `add-folder`, `add-resource`, `localization`, `spm2app`, `to-spm` |
+| `kxapp license …` | Shows the license state, starts a trial or activates this computer: `status`, `trial`, `activate`, `refresh`, `deactivate` |
+| `kxapp mcp` | MCP server for AI coding agents, see [doc/en/ai-agents.md](doc/en/ai-agents.md) |
+| `kxapp version` | Prints version information |
 | `kxstore …` | App Store Connect from the command line: `login` with an API key, `cert` / `profile` / `device` / `bundle`, `build upload`, `metadata`, `screenshot`, `review submit`, `testflight`, `iap`, `pricing`, or everything as one `kxstore release`; see [doc/en/ai-agents.md](doc/en/ai-agents.md#5-publish-to-the-app-store-with-kxstore) |
 
 Every command accepts `--help` for its full list of options.
 
-### `kxbuild build` options
+### `kxapp build` options
 
 ```text
-kxbuild build <project.xcodeproj|project.xcworkspace|package dir> [flags]
+kxapp build <project.xcodeproj|project.xcworkspace|package dir> [flags]
 ```
 
 | Option | Description |
@@ -184,19 +184,19 @@ kxbuild build <project.xcodeproj|project.xcworkspace|package dir> [flags]
 
 | Goal | Command |
 |---|---|
-| Install a Debug build on the iPhone | `kxbuild build .\MyApp.xcodeproj --install` |
-| Release .ipa for the App Store | `kxbuild build .\MyApp.xcodeproj -c Release --export app-store` |
-| Sign with a Distribution certificate chosen on the command line | `kxbuild build .\MyApp.xcodeproj -c Release -D CODE_SIGN_IDENTITY="Apple Distribution"` |
-| Set version and build number for one build | `kxbuild build .\MyApp.xcodeproj -D MARKETING_VERSION=1.2.0 -D CURRENT_PROJECT_VERSION=45` |
-| Check that it compiles, without signing | `kxbuild build .\MyApp.xcodeproj -D CODE_SIGNING_ALLOWED=NO` |
-| Simulator SDK compile check | `kxbuild build .\MyApp.xcodeproj --sdk iphonesimulator -D CODE_SIGNING_ALLOWED=NO` |
-| Build one library target only | `kxbuild build .\MyApp.xcodeproj -t MyKit --ignoreDependence` |
-| Reset Swift package caches | `kxbuild project resolve .\MyApp.xcworkspace --force` |
-| List schemes, targets and bundle IDs | `kxbuild project info .\MyApp.xcodeproj` |
+| Install a Debug build on the iPhone | `kxapp build .\MyApp.xcodeproj --install` |
+| Release .ipa for the App Store | `kxapp build .\MyApp.xcodeproj -c Release --export app-store` |
+| Sign with a Distribution certificate chosen on the command line | `kxapp build .\MyApp.xcodeproj -c Release -D CODE_SIGN_IDENTITY="Apple Distribution"` |
+| Set version and build number for one build | `kxapp build .\MyApp.xcodeproj -D MARKETING_VERSION=1.2.0 -D CURRENT_PROJECT_VERSION=45` |
+| Check that it compiles, without signing | `kxapp build .\MyApp.xcodeproj -D CODE_SIGNING_ALLOWED=NO` |
+| Simulator SDK compile check | `kxapp build .\MyApp.xcodeproj --sdk iphonesimulator -D CODE_SIGNING_ALLOWED=NO` |
+| Build one library target only | `kxapp build .\MyApp.xcodeproj -t MyKit --ignoreDependence` |
+| Reset Swift package caches | `kxapp project resolve .\MyApp.xcworkspace --force` |
+| List schemes, targets and bundle IDs | `kxapp project info .\MyApp.xcodeproj` |
 
-### `kxbuild run` options
+### `kxapp run` options
 
-`kxbuild run` takes the same build options as `kxbuild build` (`-s`, `-c`, `-D`, `--clean`, `-j`, `--explain`, `--no-cache` and the Swift package options), plus:
+`kxapp run` takes the same build options as `kxapp build` (`-s`, `-c`, `-D`, `--clean`, `-j`, `--explain`, `--no-cache` and the Swift package options), plus:
 
 | Option | Description |
 |---|---|
@@ -206,9 +206,9 @@ kxbuild build <project.xcodeproj|project.xcworkspace|package dir> [flags]
 | `--wait-logs D`, `--log-file FILE` | Collects the app's logs (os_log, Logger, NSLog) for this long after the launch, optionally into a JSON-lines file |
 | `--screenshot FILE`, `--view-hierarchy FILE` | Saves a PNG screenshot and the view hierarchy as JSON after the launch |
 
-### `kxbuild test` options
+### `kxapp test` options
 
-`kxbuild test` runs on a connected device with iOS 17 or later and takes the same build options as `kxbuild build`, plus `--udid` and `--connection-type` as above and:
+`kxapp test` runs on a connected device with iOS 17 or later and takes the same build options as `kxapp build`, plus `--udid` and `--connection-type` as above and:
 
 | Option | Description |
 |---|---|
@@ -221,7 +221,7 @@ kxbuild build <project.xcodeproj|project.xcworkspace|package dir> [flags]
 All commands exit with 0 on success and non-zero on failure. A typical CI command for a release .ipa:
 
 ```shell
-kxbuild build MyApp.xcworkspace -s MyApp -c Release --export app-store --clean --derivedDataDir ./out --skip-package-updates --ipa ./out/MyApp.ipa --json
+kxapp build MyApp.xcworkspace -s MyApp -c Release --export app-store --clean --derivedDataDir ./out --skip-package-updates --ipa ./out/MyApp.ipa --json
 ```
 
 With `--json`, every line on stdout is one JSON event (`log`, `progress`, `diagnostic`, and a final `result`):
@@ -231,11 +231,11 @@ With `--json`, every line on stdout is one JSON event (`log`, `progress`, `diagn
 {"type":"result","command":"build","schemaVersion":1,"data":{"success":true,"duration":"1m12s","output":"…","products":["…"],"ipa":["out/MyApp.ipa"],"schemaVersion":1}}
 ```
 
-Leave `--json` off when troubleshooting, because error details appear only in the normal output. Set `KXBUILD_NO_UPDATE_CHECK` to turn off update prompts in CI.
+Leave `--json` off when troubleshooting, because error details appear only in the normal output. Set `KXAPP_NO_UPDATE_CHECK` to turn off update prompts in CI.
 
 ## 🔧 xcodebuild Compatibility
 
-The `bin` folder of the install directory contains `xcodebuild`, `xcrun` and `codesign`, named the same as on macOS. When React Native, Expo, Flutter or Cordova scripts — or your own scripts — call them, they run kxbuild's versions, so they work unchanged. On macOS the system's own commands stay first on `PATH`, so use `kxbuild build` there.
+The `bin` folder of the install directory contains `xcodebuild`, `xcrun` and `codesign`, named the same as on macOS. When React Native, Expo, Flutter or Cordova scripts — or your own scripts — call them, they run kxapp's versions, so they work unchanged. On macOS the system's own commands stay first on `PATH`, so use `kxapp build` there.
 
 ```shell
 xcodebuild -workspace ios/MyApp.xcworkspace -scheme MyApp -configuration Debug -sdk iphoneos
@@ -255,7 +255,7 @@ xcrun --sdk iphoneos --show-sdk-path
 
 `-exportArchive` signs the archive for the `method` in ExportOptions.plist (`app-store-connect`, `release-testing`, `enterprise`, `debugging`, or the older names) with the certificate and profile in `keychain`, and writes the .ipa to `-exportPath`.
 
-Not supported: `analyze`, `docbuild`, `-create-xcframework`, localization import/export and platform downloads. Other xcodebuild options are accepted and ignored. Exit codes follow xcodebuild: 64 usage error, 65 build failure or unsupported action, 66 input file not found. You can also get the App Store .ipa in one step with `kxbuild build -c Release --export app-store`.
+Not supported: `analyze`, `docbuild`, `-create-xcframework`, localization import/export and platform downloads. Other xcodebuild options are accepted and ignored. Exit codes follow xcodebuild: 64 usage error, 65 build failure or unsupported action, 66 input file not found. You can also get the App Store .ipa in one step with `kxapp build -c Release --export app-store`.
 
 `xcrun` finds and runs SDK and toolchain tools (`--show-sdk-path`, `--show-sdk-version`, `-f TOOL`, `xcrun clang …`). `codesign` signs and verifies with the same options, output and exit codes as on macOS.
 
@@ -263,7 +263,7 @@ Not supported: `analyze`, `docbuild`, `-create-xcframework`, localization import
 
 You need a .p12 certificate (with its private key) and a .mobileprovision profile from your Apple Developer account: Apple Development + a development profile containing your iPhone's UDID for testing, Apple Distribution + an App Store profile for release.
 
-Put them in a `keychain` folder. The one in the project root applies to that project; the one under `KXBUILD_HOME` is shared by all projects. Both are merged, and on macOS the system keychain is used too.
+Put them in a `keychain` folder. The one in the project root applies to that project; the one under `KXAPP_HOME` is shared by all projects. Both are merged, and on macOS the system keychain is used too.
 
 ```text
 keychain/
@@ -285,12 +285,12 @@ As in Xcode, the project's signing settings decide which certificate and profile
 
 ## 📱 Installing on a Device
 
-kxbuild installs `kxdevice` alongside it for talking to iPhones over USB.
+kxapp installs `kxdevice` alongside it for talking to iPhones over USB.
 
 ```shell
 kxdevice doctor                   # check and repair device support (usbmuxd)
 kxdevice device list              # first column is the UDID
-kxbuild build .\MyApp.xcodeproj --install
+kxapp build .\MyApp.xcodeproj --install
 kxdevice install .\build\MyApp.ipa
 ```
 
@@ -305,7 +305,7 @@ With several devices connected, `--install` uses the first one; pass `--udid` to
 
 ## 🔍 Troubleshooting
 
-**`kxbuild: command not found` after installing**
+**`kxapp: command not found` after installing**
 
 Open a new terminal so the updated `PATH` takes effect. If it still fails, check that the `bin` folder of the install directory is on `PATH`.
 
@@ -315,7 +315,7 @@ You built the .xcodeproj. Run `pod install`, then build the generated .xcworkspa
 
 **Debug build fails to link with `undefined symbol: …vpfi`**
 
-A known issue in the open-source Swift compiler when compiling file by file. Set `KXBUILD_SWIFT_WHOLE_MODULE=all` (or pass `-D KXBUILD_SWIFT_WHOLE_MODULE=all` for one build) to build every Swift target as a whole module.
+A known issue in the open-source Swift compiler when compiling file by file. Set `KXAPP_SWIFT_WHOLE_MODULE=all` (or pass `-D KXAPP_SWIFT_WHOLE_MODULE=all` for one build) to build every Swift target as a whole module.
 
 **`No signing certificate matching '…' found`**
 
@@ -323,11 +323,11 @@ The keychain folder has no certificate of the type or team the project asks for.
 
 **Something else fails**
 
-Run `kxbuild doctor -v` (with the project path, if it's project-specific). It fixes most environment problems; its output is the most useful thing to include in a bug report.
+Run `kxapp doctor -v` (with the project path, if it's project-specific). It fixes most environment problems; its output is the most useful thing to include in a bug report.
 
 ## 🗂️ Sample Apps and Templates
 
-These sample apps build and run on iPhone with kxbuild from Windows, Linux or macOS. The templates behind `kxbuild project create` live in their own repository, open to suggestions:
+These sample apps build and run on iPhone with kxapp from Windows, Linux or macOS. The templates behind `kxapp project create` live in their own repository, open to suggestions:
 
 | Repository | What's inside |
 | --- | --- |
@@ -340,14 +340,14 @@ These sample apps build and run on iPhone with kxbuild from Windows, Linux or ma
 | [.NET MAUI Gallery](https://github.com/kxbuild/maui-gallery) | 53 .NET MAUI demos: layouts, controls, CollectionView, shapes, Blazor Hybrid, sensors, haptics, geolocation |
 | [Godot Gallery](https://github.com/kxbuild/godot-gallery) | 10 Godot 4 demos exported to iOS |
 | [Unity Gallery](https://github.com/kxbuild/unity-gallery) | 10 Unity 6 demos exported to iOS |
-| [KXBuild App Templates](https://github.com/kxbuild/kxbuild-app-templates) | Project and target templates for `kxbuild project create` and `add-target` |
+| [KXApp App Templates](https://github.com/kxbuild/kxbuild-app-templates) | Project and target templates for `kxapp project create` and `add-target` |
 
 ## 📣 Feedback
 
 <div align="center">
 
 🐛 Found a problem or have a suggestion? [Open an Issue](../../issues/new)<br/>
-Please include the output of `kxbuild version` and `kxbuild doctor -v`, plus the full log of the failing command.<br/>
+Please include the output of `kxapp version` and `kxapp doctor -v`, plus the full log of the failing command.<br/>
 ⭐ Find it useful? [Star](../../stargazers) this repo, or Watch it to hear about new releases.
 
 

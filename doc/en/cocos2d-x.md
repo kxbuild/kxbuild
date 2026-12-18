@@ -1,8 +1,8 @@
-# Build Cocos Creator and cocos2d-x iOS games with kxbuild
+# Build Cocos Creator and cocos2d-x iOS games with kxapp
 
 **English** · [简体中文](../zh/cocos2d-x.md)
 
-kxbuild builds the iOS version of a Cocos Creator 3.8 or Cocos 4 game, signs it and installs it on your iPhone. The engine builds along with your game, with no changes to the engine or the project settings. Older cocos2d-x 3.x and 4.x projects are supported too, see [cocos2d-x 3.x and 4.x](#cocos2d-x-3x-and-4x).
+kxapp builds the iOS version of a Cocos Creator 3.8 or Cocos 4 game, signs it and installs it on your iPhone. The engine builds along with your game, with no changes to the engine or the project settings. Older cocos2d-x 3.x and 4.x projects are supported too, see [cocos2d-x 3.x and 4.x](#cocos2d-x-3x-and-4x).
 
 ## Cocos Creator
 
@@ -38,7 +38,7 @@ The first build ends with an error that the Xcode generator is missing. Your gam
 Do this after the first build. Doctor generates the Xcode project in `build\ios\proj` and prints the build-and-install command on its last line. Run it again after you change native code in the `native` folder or the iOS build options.
 
 ```shell
-kxbuild doctor D:\work\MyGame
+kxapp doctor D:\work\MyGame
 ```
 
 ### 3. Build and install on the iPhone
@@ -46,7 +46,7 @@ kxbuild doctor D:\work\MyGame
 Set up [signing](../../README.md#-signing), connect the iPhone over USB and run the command doctor printed. When the project name has only letters, digits, `-` and `_`, the target is `<project name>-mobile`; otherwise it is `CocosGame`.
 
 ```shell
-kxbuild build .\build\ios\proj\MyGame.xcodeproj -t MyGame-mobile --install
+kxapp build .\build\ios\proj\MyGame.xcodeproj -t MyGame-mobile --install
 ```
 
 After you change scenes, scripts or assets in the Cocos Creator editor, run the `cocos build` command from step 1 and then this command again. You don't need to run doctor again.
@@ -56,7 +56,7 @@ After you change scenes, scripts or assets in the Cocos Creator editor, run the 
 Change `"debug": true` to `"debug": false` in `ios-build.json`, run the `cocos build` command from step 1 again, then build with the Release configuration to get an .ipa.
 
 ```shell
-kxbuild build .\build\ios\proj\MyGame.xcodeproj -c Release -t MyGame-mobile
+kxapp build .\build\ios\proj\MyGame.xcodeproj -c Release -t MyGame-mobile
 ```
 
 Building with cocos-cli only reformats `package.json` and adds `settings/cocos.config.json` to a Creator 3.8 project. Review these two changes before you commit.
@@ -76,7 +76,7 @@ cocos new MyGame -l cpp -p com.example.mygame -d .
 Do this the first time you build a project. Doctor checks your cocos2d-x setup and prepares the iOS project. For 4.x, this step also generates the Xcode project in the `build-xcode` folder.
 
 ```shell
-kxbuild doctor D:\work\MyGame
+kxapp doctor D:\work\MyGame
 ```
 
 ### 3. Build and install on the iPhone
@@ -86,13 +86,13 @@ Set up [signing](../../README.md#-signing), connect the iPhone over USB, then ru
 **3.x project**
 
 ```shell
-kxbuild build .\proj.ios_mac\MyGame.xcodeproj -t MyGame-mobile --install
+kxapp build .\proj.ios_mac\MyGame.xcodeproj -t MyGame-mobile --install
 ```
 
 **4.x project**
 
 ```shell
-kxbuild build .\build-xcode\MyGame.xcodeproj -t MyGame --install
+kxapp build .\build-xcode\MyGame.xcodeproj -t MyGame --install
 ```
 
 ### 4. Release
@@ -102,11 +102,11 @@ Build with the Release configuration to get an .ipa.
 **3.x project**
 
 ```shell
-kxbuild build .\proj.ios_mac\MyGame.xcodeproj -c Release -t MyGame-mobile
+kxapp build .\proj.ios_mac\MyGame.xcodeproj -c Release -t MyGame-mobile
 ```
 
 **4.x project**
 
 ```shell
-kxbuild build .\build-xcode\MyGame.xcodeproj -c Release -t MyGame
+kxapp build .\build-xcode\MyGame.xcodeproj -c Release -t MyGame
 ```

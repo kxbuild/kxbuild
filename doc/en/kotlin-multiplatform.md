@@ -1,8 +1,8 @@
-# Build the iOS app of a Kotlin Multiplatform project with kxbuild
+# Build the iOS app of a Kotlin Multiplatform project with kxapp
 
 **English** · [简体中文](../zh/kotlin-multiplatform.md)
 
-kxbuild builds the iOS app of a Kotlin Multiplatform project on Windows, Linux or macOS. The `iosApp` project and your Gradle build scripts need no changes, and Compose Multiplatform works too.
+kxapp builds the iOS app of a Kotlin Multiplatform project on Windows, Linux or macOS. The `iosApp` project and your Gradle build scripts need no changes, and Compose Multiplatform works too.
 
 ## Steps
 
@@ -19,7 +19,7 @@ Skip this step for an existing project. Otherwise create one with the Kotlin Mul
 Do this the first time you build a project. Doctor checks your Kotlin Multiplatform setup and prepares the iOS project. The first run downloads a few hundred MB and takes a while. Run it again after you upgrade Kotlin.
 
 ```shell
-kxbuild doctor D:\work\mykmpapp\iosApp\iosApp.xcodeproj
+kxapp doctor D:\work\mykmpapp\iosApp\iosApp.xcodeproj
 ```
 
 ### 4. Build and install on the iPhone
@@ -27,7 +27,7 @@ kxbuild doctor D:\work\mykmpapp\iosApp\iosApp.xcodeproj
 Set up [signing](../../README.md#-signing), connect the iPhone over USB, then run this in the project root. The Gradle task that builds the shared Kotlin framework runs as part of the build.
 
 ```shell
-kxbuild build .\iosApp\iosApp.xcodeproj --install
+kxapp build .\iosApp\iosApp.xcodeproj --install
 ```
 
 ### 5. Release
@@ -35,5 +35,5 @@ kxbuild build .\iosApp\iosApp.xcodeproj --install
 Build with the Release configuration to get an .ipa in the `iosApp` folder.
 
 ```shell
-kxbuild build .\iosApp\iosApp.xcodeproj -c Release
+kxapp build .\iosApp\iosApp.xcodeproj -c Release
 ```

@@ -1,8 +1,8 @@
-# 用 kxbuild 构建 Unity 导出的 iOS 工程
+# 用 kxapp 构建 Unity 导出的 iOS 工程
 
 [English](../en/unity.md) · **简体中文**
 
-kxbuild 在 Windows、Linux 或 macOS 上构建 Unity 导出的 iOS 工程，完成签名并安装到 iPhone。照常从 Unity 导出，把导出目录当作普通的 Xcode 工程即可。不需要 Unity 插件，也不用修改 Unity 工程设置。
+kxapp 在 Windows、Linux 或 macOS 上构建 Unity 导出的 iOS 工程，完成签名并安装到 iPhone。照常从 Unity 导出，把导出目录当作普通的 Xcode 工程即可。不需要 Unity 插件，也不用修改 Unity 工程设置。
 
 ## 步骤
 
@@ -15,7 +15,7 @@ kxbuild 在 Windows、Linux 或 macOS 上构建 Unity 导出的 iOS 工程，完
 doctor 检查构建环境，并补齐缺少的部分。
 
 ```shell
-kxbuild doctor .\Unity-iPhone.xcodeproj
+kxapp doctor .\Unity-iPhone.xcodeproj
 ```
 
 如果用了带 iOS 依赖的插件（如 Firebase、Google Mobile Ads），导出目录里会有 Podfile，此时还要在导出目录执行 `pod install`，见 [CocoaPods](cocoapods.md)。
@@ -27,13 +27,13 @@ kxbuild doctor .\Unity-iPhone.xcodeproj
 **没有 Podfile**
 
 ```shell
-kxbuild build .\Unity-iPhone.xcodeproj -t Unity-iPhone --install
+kxapp build .\Unity-iPhone.xcodeproj -t Unity-iPhone --install
 ```
 
 **有 Podfile，已执行 `pod install`**
 
 ```shell
-kxbuild build .\Unity-iPhone.xcworkspace -t Unity-iPhone --install
+kxapp build .\Unity-iPhone.xcworkspace -t Unity-iPhone --install
 ```
 
 ### 4. 发布
@@ -43,13 +43,13 @@ kxbuild build .\Unity-iPhone.xcworkspace -t Unity-iPhone --install
 **没有 Podfile**
 
 ```shell
-kxbuild build .\Unity-iPhone.xcodeproj -c Release -t Unity-iPhone
+kxapp build .\Unity-iPhone.xcodeproj -c Release -t Unity-iPhone
 ```
 
 **有 Podfile，已执行 `pod install`**
 
 ```shell
-kxbuild build .\Unity-iPhone.xcworkspace -c Release -t Unity-iPhone
+kxapp build .\Unity-iPhone.xcworkspace -c Release -t Unity-iPhone
 ```
 
 修改 Unity 工程后，重新导出到同一目录再构建即可。

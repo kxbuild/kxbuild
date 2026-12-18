@@ -1,8 +1,8 @@
-# 用 kxbuild 构建 CocoaPods iOS 工程
+# 用 kxapp 构建 CocoaPods iOS 工程
 
 [English](../en/cocoapods.md) · **简体中文**
 
-使用 CocoaPods 的 iOS 工程继续用 `pod` 管理依赖，kxbuild 在 Windows、Linux 或 macOS 上构建 `pod install` 生成的工作区。CocoaPods 随 kxbuild 一起安装，任何终端里都能直接使用 `pod`。无论是 Swift 还是 Objective-C 工程，Podfile 和工程都无需修改。
+使用 CocoaPods 的 iOS 工程继续用 `pod` 管理依赖，kxapp 在 Windows、Linux 或 macOS 上构建 `pod install` 生成的工作区。CocoaPods 随 kxapp 一起安装，任何终端里都能直接使用 `pod`。无论是 Swift 还是 Objective-C 工程，Podfile 和工程都无需修改。
 
 ## 步骤
 
@@ -11,7 +11,7 @@
 doctor 会检查 CocoaPods，缺少时自动安装。
 
 ```shell
-kxbuild doctor
+kxapp doctor
 ```
 
 完成后新开一个终端，下面的命令能输出版本号即可。
@@ -25,7 +25,7 @@ pod --version
 新工程可以用自带 Podfile 的模板，创建后会自动执行 `pod install`，然后直接跳到第 4 步。
 
 ```shell
-kxbuild project create -t app-swift-cocoapods -n MyApp -b com.example.myapp -o D:\projects
+kxapp project create -t app-swift-cocoapods -n MyApp -b com.example.myapp -o D:\projects
 ```
 
 已有工程还没有 Podfile 时，在 .xcodeproj 所在目录创建一个；已经有 Podfile 的直接进入下一步。
@@ -61,7 +61,7 @@ pod install
 配置好[签名](../../README_zh.md#-签名)，用 USB 连接 iPhone，然后执行：
 
 ```shell
-kxbuild build .\MyApp.xcworkspace --install
+kxapp build .\MyApp.xcworkspace --install
 ```
 
 ### 5. 发布
@@ -69,7 +69,7 @@ kxbuild build .\MyApp.xcworkspace --install
 用 Release 配置构建工作区，在工程目录下得到 `build\MyApp.ipa`。
 
 ```shell
-kxbuild build .\MyApp.xcworkspace -c Release
+kxapp build .\MyApp.xcworkspace -c Release
 ```
 
 ## 更新依赖

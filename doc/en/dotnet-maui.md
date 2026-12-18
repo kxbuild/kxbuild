@@ -1,8 +1,8 @@
-# Build .NET MAUI iOS apps with kxbuild
+# Build .NET MAUI iOS apps with kxapp
 
 **English** · [简体中文](../zh/dotnet-maui.md)
 
-.NET MAUI and .NET for iOS projects build, run and debug on your iPhone from Windows. You keep using the `dotnet` commands you know: after `kxbuild doctor`, `dotnet build`, `dotnet run` and `dotnet publish` produce signed apps directly. The project itself needs no changes.
+.NET MAUI and .NET for iOS projects build, run and debug on your iPhone from Windows. You keep using the `dotnet` commands you know: after `kxapp doctor`, `dotnet build`, `dotnet run` and `dotnet publish` produce signed apps directly. The project itself needs no changes.
 
 ## Steps
 
@@ -18,10 +18,10 @@ For a plain .NET for iOS project (`dotnet new ios`), `dotnet workload install io
 
 ### 2. Run doctor
 
-Doctor sets up the .NET iOS workload to build and sign with kxbuild. Run it again after you install or update the .NET SDK.
+Doctor sets up the .NET iOS workload to build and sign with kxapp. Run it again after you install or update the .NET SDK.
 
 ```shell
-kxbuild doctor
+kxapp doctor
 ```
 
 ### 3. Target iOS only
@@ -60,7 +60,7 @@ The signed .ipa is written to `bin/Release/net11.0-ios/ios-arm64/publish/`.
 
 ## In VS Code
 
-Install the [KXBuild extension](vscode.md), open the project folder, pick the iPhone in the KXBuild view and press F5 to build, install and stop at your breakpoints in C#. **KXBuild: Hot Reload (.NET)** starts `dotnet watch` for you.
+Install the [KXApp extension](vscode.md), open the project folder, pick the iPhone in the KXApp view and press F5 to build, install and stop at your breakpoints in C#. **KXApp: Hot Reload (.NET)** starts `dotnet watch` for you.
 
 ## Sample app
 

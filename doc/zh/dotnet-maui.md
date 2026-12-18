@@ -1,8 +1,8 @@
-# 用 kxbuild 构建 .NET MAUI iOS 应用
+# 用 kxapp 构建 .NET MAUI iOS 应用
 
 [English](../en/dotnet-maui.md) · **简体中文**
 
-.NET MAUI 和 .NET for iOS 工程可以在 Windows 上构建、安装到 iPhone 并调试。继续使用熟悉的 `dotnet` 命令即可，运行过 `kxbuild doctor` 后，`dotnet build`、`dotnet run`、`dotnet publish` 直接产出已签名的应用，工程本身无需改动。
+.NET MAUI 和 .NET for iOS 工程可以在 Windows 上构建、安装到 iPhone 并调试。继续使用熟悉的 `dotnet` 命令即可，运行过 `kxapp doctor` 后，`dotnet build`、`dotnet run`、`dotnet publish` 直接产出已签名的应用，工程本身无需改动。
 
 ## 步骤
 
@@ -18,10 +18,10 @@ dotnet workload install maui-ios
 
 ### 2. 运行 doctor
 
-doctor 会配置 .NET iOS 工作负载，让它用 kxbuild 构建和签名。安装或升级 .NET SDK 后再运行一次。
+doctor 会配置 .NET iOS 工作负载，让它用 kxapp 构建和签名。安装或升级 .NET SDK 后再运行一次。
 
 ```shell
-kxbuild doctor
+kxapp doctor
 ```
 
 ### 3. 只保留 iOS 目标
@@ -60,7 +60,7 @@ dotnet publish -c Release
 
 ## 在 VS Code 中使用
 
-安装 [KXBuild 插件](vscode.md)，打开工程目录，在 KXBuild 视图中选择 iPhone，按 F5 即可构建、安装，并在 C# 断点处停下。**KXBuild: Hot Reload (.NET)** 会替你启动 `dotnet watch`。
+安装 [KXApp 插件](vscode.md)，打开工程目录，在 KXApp 视图中选择 iPhone，按 F5 即可构建、安装，并在 C# 断点处停下。**KXApp: Hot Reload (.NET)** 会替你启动 `dotnet watch`。
 
 ## 示例应用
 
