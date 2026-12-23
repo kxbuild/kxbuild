@@ -88,8 +88,8 @@ Step-by-step video tutorials for each stack are on [kxapp.com](https://www.kxapp
 
 The *Get Started with KXApp* walkthrough opens after you install the extension. It has four steps:
 
-1. **Set up the toolchain.** Click *Install KXApp*, then run *KXApp: Doctor* to check and fix your environment.
-2. **Activate your license.** Activate this machine with a code, or start a free trial.
+1. **Set up the toolchain.** Click *Install KXApp*. When it asks for an install code, sign in on the [install page](https://www.kxapp.com/install.html) (signing up is free), copy the install command there and paste the whole command into the box. Install codes expire; if yours has, copy the command again. Then run *KXApp: Doctor* to check and fix your environment.
+2. **Activate your license.** After installing, the free license that comes with your account is normally activated for you. If it isn't, or to use a paid license, sign in on the [website](https://www.kxapp.com) to see your license code and activate this machine with it.
 3. **Create or open a project.** Run *KXApp: New Project*, or open a folder with an .xcodeproj, .xcworkspace or Package.swift.
 4. **Select a device, build and debug.** Connect your iPhone over USB, tap *Trust This Computer*, turn on Developer Mode (Settings → Privacy & Security), and press F5.
 
