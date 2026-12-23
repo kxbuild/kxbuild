@@ -77,18 +77,21 @@ Claude Code、GitHub Copilot、Cursor、Codex、Windsurf 都能构建应用、�
 
 ## 📥 安装
 
-按系统执行对应命令，根据提示操作即可。
+1. **准备 iOS SDK 和 Swift。** 按[安装页](https://www.kxapp.com/zh/install.html)的“准备工作”下载 iOS SDK，并安装 Swift。
+2. **复制安装命令。** 登录[安装页](https://www.kxapp.com/zh/install.html)（没有账号可以免费注册），复制对应系统的命令，在终端执行，再根据提示操作。
+
+命令的格式如下，`YOUR_INSTALL_CODE` 的位置是你的安装码，登录后安装页会自动填好。安装码有有效期，过期了就回安装页重新复制。
 
 **Linux / macOS / WSL**
 
 ```shell
-curl -fsSL https://www.kxapp.com/install.sh | bash
+curl -fsSL 'https://www.kxapp.com/install.sh?code=YOUR_INSTALL_CODE' | bash
 ```
 
 **Windows（PowerShell）**
 
 ```powershell
-irm https://www.kxapp.com/install.ps1 | iex
+irm 'https://www.kxapp.com/install.ps1?code=YOUR_INSTALL_CODE' | iex
 ```
 
 - 默认安装到 `~/kxapp`（Windows 为 `%USERPROFILE%\kxapp`），安装时会先询问，可输入其他绝对路径。安装脚本会设置 `KXAPP_HOME` 并把其中的 `bin` 加入 `PATH`。
